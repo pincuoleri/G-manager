@@ -1,0 +1,32 @@
+# Windows:
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.idea
+
+# MacOs
+.DS_Store
+
+# Python:
+*.py[cod]
+*.so
+*.egg
+*.egg-info
+dist
+build
+*.png
+
+# My configurations:
+db.ini
+deploy_key_rsa
+
+# env
+.venv
+logs
+screen
+out
+reports
+out_put
+env_code.md
+starter.sh
+debug.py
