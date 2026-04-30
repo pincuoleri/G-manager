@@ -6,6 +6,7 @@ Desktop.ini
 
 # MacOs
 .DS_Store
+.idea/
 
 # Python:
 *.py[cod]
